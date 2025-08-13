@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Food Delivery App Custom Colors */
+  --primary: hsl(14, 100%, 60%); /* #FF6B35 */
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 25%, 22%); /* #2D3748 */
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --accent: hsl(147, 43%, 57%); /* #48BB78 */
+  --accent-foreground: hsl(0, 0%, 100%);
+  --neutral: hsl(210, 17%, 98%); /* #F7FAFC */
+  --neutral-foreground: hsl(210, 25%, 22%);
+  
+  /* Base system colors */
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(210, 25%, 7.8431%);
+  --card: hsl(180, 6.6667%, 97.0588%);
+  --card-foreground: hsl(210, 25%, 7.8431%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 25%, 7.8431%);
+  --muted: hsl(240, 1.9608%, 90%);
+  --muted-foreground: hsl(210, 25%, 7.8431%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(201.4286, 30.4348%, 90.9804%);
+  --input: hsl(200, 23.0769%, 97.4510%);
+  --ring: hsl(14, 100%, 60%); /* Match primary */
+  --chart-1: hsl(14, 100%, 60%);
+  --chart-2: hsl(159.7826, 100%, 36.0784%);
+  --chart-3: hsl(42.0290, 92.8251%, 56.2745%);
+  --chart-4: hsl(147.1429, 78.5047%, 41.9608%);
+  --chart-5: hsl(341.4894, 75.2000%, 50.9804%);
+  --sidebar: hsl(180, 6.6667%, 97.0588%);
+  --sidebar-foreground: hsl(210, 25%, 7.8431%);
+  --sidebar-primary: hsl(14, 100%, 60%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(211.5789, 51.3514%, 92.7451%);
+  --sidebar-accent-foreground: hsl(14, 100%, 60%);
+  --sidebar-border: hsl(205.0000, 25.0000%, 90.5882%);
+  --sidebar-ring: hsl(14, 100%, 60%);
+  --font-sans: Inter, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 1rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 1px 2px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 1px 2px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 2px 4px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 4px 6px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 8px 10px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(0, 0%, 0%);
+  --foreground: hsl(200, 6.6667%, 91.1765%);
+  --card: hsl(228, 9.8039%, 10%);
+  --card-foreground: hsl(0, 0%, 85.0980%);
+  --popover: hsl(0, 0%, 0%);
+  --popover-foreground: hsl(200, 6.6667%, 91.1765%);
+  --primary: hsl(14, 100%, 60%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 25%, 22%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --accent: hsl(147, 43%, 57%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --neutral: hsl(210, 25%, 8%);
+  --neutral-foreground: hsl(0, 0%, 85.0980%);
+  --muted: hsl(0, 0%, 9.4118%);
+  --muted-foreground: hsl(210, 3.3898%, 46.2745%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(210, 5.2632%, 14.9020%);
+  --input: hsl(207.6923, 27.6596%, 18.4314%);
+  --ring: hsl(14, 100%, 60%);
+  --chart-1: hsl(14, 100%, 60%);
+  --chart-2: hsl(159.7826, 100%, 36.0784%);
+  --chart-3: hsl(42.0290, 92.8251%, 56.2745%);
+  --chart-4: hsl(147.1429, 78.5047%, 41.9608%);
+  --chart-5: hsl(341.4894, 75.2000%, 50.9804%);
+  --sidebar: hsl(228, 9.8039%, 10%);
+  --sidebar-foreground: hsl(0, 0%, 85.0980%);
+  --sidebar-primary: hsl(14, 100%, 60%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(205.7143, 70%, 7.8431%);
+  --sidebar-accent-foreground: hsl(14, 100%, 60%);
+  --sidebar-border: hsl(205.7143, 15.7895%, 26.0784%);
+  --sidebar-ring: hsl(14, 100%, 60%);
+  --font-sans: Inter, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 1rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 1px 2px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 1px 2px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 2px 4px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 4px 6px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00), 0px 8px 10px -1px hsl(14, 100%, 60% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(14, 100%, 60% / 0.00);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+}
+
+@layer components {
+  /* Custom gradient for hero section */
+  .hero-gradient {
+    background: linear-gradient(to right, var(--primary), hsl(28, 100%, 60%));
+  }
+
+  /* Food card hover effects */
+  .food-card {
+    @apply transition-shadow duration-300 hover:shadow-xl;
+  }
+
+  .food-card img {
+    @apply transition-transform duration-300 group-hover:scale-105;
+  }
+
+  /* Button styles matching design */
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-secondary-foreground hover:bg-secondary/90 transition-colors;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-accent-foreground hover:bg-accent/90 transition-colors;
+  }
+
+  /* Category filter buttons */
+  .category-btn {
+    @apply px-6 py-3 rounded-full border-2 border-gray-200 hover:border-primary hover:text-primary transition-colors;
+  }
+
+  .category-btn.active {
+    @apply border-primary bg-primary text-white;
+  }
+
+  /* Order status indicators */
+  .status-pending {
+    @apply bg-yellow-500;
+  }
+
+  .status-preparing {
+    @apply bg-primary;
+  }
+
+  .status-delivered {
+    @apply bg-accent;
+  }
+
+  /* Custom scrollbar for cart sidebar */
+  .cart-scroll::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .cart-scroll::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+
+  .cart-scroll::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded-full;
+  }
+
+  .cart-scroll::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400;
+  }
+}
+
+@layer utilities {
+  /* Custom utilities for the food delivery app */
+  .text-primary {
+    color: var(--primary);
+  }
+
+  .text-secondary {
+    color: var(--secondary);
+  }
+
+  .text-accent {
+    color: var(--accent);
+  }
+
+  .text-neutral {
+    color: var(--neutral-foreground);
+  }
+
+  .bg-neutral {
+    background-color: var(--neutral);
+  }
+
+  .border-primary {
+    border-color: var(--primary);
+  }
+
+  .border-secondary {
+    border-color: var(--secondary);
+  }
+
+  .border-accent {
+    border-color: var(--accent);
+  }
+
+  /* Shadow utilities */
+  .shadow-food-card {
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  }
+
+  .shadow-food-card:hover {
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  }
+}
